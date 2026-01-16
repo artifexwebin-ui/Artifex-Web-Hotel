@@ -2,7 +2,7 @@ import { Helmet } from "react-helmet-async";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import Specialization from "@/components/Specialization";
-import DentistConcept from "@/components/DentistConcept";
+import HotelConcept from "@/components/HotelConcept";
 import Services from "@/components/Services";
 
 import Approach from "@/components/Approach";
@@ -35,14 +35,14 @@ const Index = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>Artifex Web | Professional Dental Website Design & SEO in India</title>
-        <meta name="description" content="Artifex Web specializes in premium dental website design and Local SEO for dentists in India. Get more patient appointments with high-converting, mobile-friendly websites." />
+        <title>Artifex Web | Professional Hotel Website Design & SEO</title>
+        <meta name="description" content="Artifex Web specializes in premium hotel website design and Local SEO for independent hotels. Get more direct bookings with high-converting, mobile-friendly websites." />
         <link rel="canonical" href="https://artifexweb.in/" />
       </Helmet>
       <Navbar />
       <Hero />
       <Specialization />
-      <DentistConcept />
+      <HotelConcept />
       <HomePricing />
       <Services />
 

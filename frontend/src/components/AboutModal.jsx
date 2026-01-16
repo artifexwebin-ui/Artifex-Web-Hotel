@@ -79,7 +79,7 @@ const AboutModal = ({ isOpen, onClose }) => {
                                 <div>
                                     <h3 className="text-xl font-bold text-white mb-3">About Artifex</h3>
                                     <p className="text-surface-dark-muted leading-relaxed">
-                                        Artifex Web is a premium digital agency tailored for healthcare professionals and forward-thinking businesses. We don't just build websites; we engineer digital ecosystems that build trust, attract patients, and streamline operations.
+                                        Artifex Web is a premium digital agency tailored for hoteliers and forward-thinking hospitality businesses. We don't just build websites; we engineer digital ecosystems that build trust, attract guests, and streamline bookings.
                                     </p>
                                 </div>
 
@@ -101,13 +101,13 @@ const AboutModal = ({ isOpen, onClose }) => {
                                     />
                                     <FeatureItem
                                         icon={<Users className="w-5 h-5 text-emerald-500" />}
-                                        title="Patient Centric"
-                                        desc="UX designed to convert visitors into appointments."
+                                        title="Guest Centric"
+                                        desc="UX designed to convert visitors into bookings."
                                     />
                                 </div>
 
                                 <div className="pt-6 border-t border-white/5">
-                                    <p className="text-sm text-surface-dark-muted mb-4">Ready to elevate your practice?</p>
+                                    <p className="text-sm text-surface-dark-muted mb-4">Ready to elevate your property?</p>
                                     <button
                                         onClick={() => {
                                             onClose();

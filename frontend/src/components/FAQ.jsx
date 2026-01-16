@@ -7,24 +7,24 @@ import {
 } from "@/components/ui/accordion";
 const faqs = [
   {
-    question: "How much does a dental website cost in India?",
-    answer: "We offer tailored packages for Indian dentists, ranging from basic profiles to advanced SEO-ready sites. Since every practice is unique, please contact us for a quote that fits your specific needs."
+    question: "How much does a hotel website cost in India?",
+    answer: "We offer tailored packages for Indian hotels & resorts, ranging from basic profiles to advanced booking engines. Since every property is unique, please contact us for a quote that fits your specific needs."
   },
   {
     question: "Do you help with Google Maps and Local SEO?",
-    answer: "Absolutely. For Indian clinics, appearing on 'dentist near me' searches is crucial. We optimize your Google Business Profile to ensure local patients find you easily."
+    answer: "Absolutely. For hotels, appearing on 'hotels near me' searches is crucial. We optimize your Google Business Profile to ensure guests find you easily."
   },
   {
-    question: "Can patients book appointments via WhatsApp?",
-    answer: "Yes! We integrate a direct WhatsApp booking feature, which is the most popular way for patients in India to connect with doctors."
+    question: "Can guests book rooms via WhatsApp?",
+    answer: "Yes! We integrate a direct WhatsApp booking feature, which is the most popular way for guests in India to communicate with properties."
   },
   {
     question: "Will the website work on mobile phones?",
-    answer: "Yes. Over 80% of patients use mobile phones to search for doctors. Our designs are 100% mobile-responsive and load fast on all networks."
+    answer: "Yes. Over 80% of guests use mobile phones to search for stays. Our designs are 100% mobile-responsive and load fast on all networks."
   },
   {
     question: "Do you provide support after the site is live?",
-    answer: "Yes, we offer ongoing AMC (Annual Maintenance) support to handle updates, security, and changes so you can focus on your patients."
+    answer: "Yes, we offer ongoing AMC (Annual Maintenance) support to handle updates, security, and changes so you can focus on your guests."
   }
 ];
 const FAQ = () => {

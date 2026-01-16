@@ -9,18 +9,18 @@ import PricingEnquiryModal from "../components/PricingEnquiryModal";
 const plans = [
     {
         name: "Basic Starter",
-        tagline: "For New Clinics",
+        tagline: "For Trust & Enquiries",
         price: "₹8,000 - ₹14,000",
-        description: "A professional online landing page to establish your digital presence.",
+        description: "Perfect for establishing a professional digital presence.",
         icon: Shield,
         maintenance: "₹1,000",
         features: [
-            "Professional Landing Page (Single Page)",
-            "Clinic Overview & Doctor Profile",
+            "Professional Landing Page",
+            "Property Overview & Gallery",
             "Mobile Responsive Design",
-            "Direct Phone Call Button",
-            "Google Maps Location Integration",
-            "Basic Contact Form (Email Enquiries)",
+            "Direct WhatsApp & Call Booking",
+            "Contact Form for Enquiries",
+            "Google Maps Integration",
             "Fast Loading Speed"
         ],
         buttonText: "Choose Basic",
@@ -28,40 +28,40 @@ const plans = [
         gradient: "from-blue-500/20 to-cyan-500/20"
     },
     {
-        name: "Standard Growth",
-        tagline: "Most Popular",
+        name: "Growth Standard",
+        tagline: "More Direct Leads",
         price: "₹15,000 - ₹21,000",
-        description: "Enhanced features with WhatsApp integration to connect with patients instantly.",
+        description: "Designed to showcase rooms and drive enquiry volume.",
         icon: Star,
         maintenance: "₹2,000",
         features: [
             "Everything in Basic Starter",
             "5-Page Complete Website",
-            "WhatsApp Chat Integration (Direct Connect)",
-            "Patient Testimonials Section",
-            "Treatments & Services Showcase",
-            "Social Media Links (Instagram/Facebook)",
-            "Basic SEO Setup (Google My Business)"
+            "Dedicated Rooms & Rates Page",
+            "Availability Enquiry Form",
+            "Guest Reviews Section",
+            "Social Media Integration",
+            "Local SEO Setup (GMB)"
         ],
         buttonText: "Choose Standard",
         popular: true,
         gradient: "from-purple-500/20 to-pink-500/20"
     },
     {
-        name: "Premium Excellence",
-        tagline: "For Multi-Specialty",
+        name: "Premium Luxury",
+        tagline: "Full Booking System",
         price: "₹22,000 - ₹30,000",
-        description: "A complete digital ecosystem with advanced features and priority support.",
+        description: "Complete Admin & User panel for automated bookings.",
         icon: Crown,
         maintenance: "₹4,000",
         features: [
-            "Everything in Standard Growth",
-            "Smile Makeover Gallery (Before/After)",
-            "Online Appointment Booking System",
-            "Advanced SEO & Competitor Alignment",
-            "Blog Section for Dental Health Tips",
+            "Everything in Growth Standard",
+            "Admin Dashboard + User Login",
+            "Real-time Availability Calendar",
+            "Booking Management System",
             "Payment Gateway Integration",
-            "Fast Response Support",
+            "Email/WhatsApp Confirmations",
+            "Advanced SEO Strategy",
             "1 Month Free Support"
         ],
         buttonText: "Choose Premium",
@@ -82,8 +82,8 @@ const Pricing = () => {
     return (
         <div className="min-h-screen bg-black text-foreground font-sans selection:bg-primary/30">
             <Helmet>
-                <title>Pricing Plans | Artifex Web - Dental Website Design India</title>
-                <meta name="description" content="Affordable dental website design packages in India starting at ₹8,000. Includes SEO, WhatsApp booking, and mobile responsiveness." />
+                <title>Pricing Plans | Artifex Web - Hotel Website Design</title>
+                <meta name="description" content="Affordable hotel website design packages starting at ₹15,000. Drive direct bookings and showcase your property with our premium designs." />
                 <link rel="canonical" href="https://artifexweb.in/pricing" />
             </Helmet>
             <Navbar />
@@ -102,10 +102,10 @@ const Pricing = () => {
                             Simple, Transparent Pricing
                         </span>
                         <h1 className="text-4xl md:text-6xl font-medium tracking-tight text-white">
-                            Invest in Your <span className="font-serif italic text-primary">Clinic's Growth</span>
+                            Invest in Your <span className="font-serif italic text-primary">Property's Growth</span>
                         </h1>
                         <p className="text-lg text-white/60 max-w-2xl mx-auto">
-                            Packages tailored specifically for Dentists in India. No hidden fees, just results.
+                            Packages tailored specifically for Hotels & Resorts. Drive direct bookings now.
                         </p>
                     </motion.div>
 

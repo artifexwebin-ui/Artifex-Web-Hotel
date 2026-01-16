@@ -4,23 +4,23 @@ import { Link } from "react-router-dom";
 
 const industries = [
     {
-        icon: Stethoscope,
-        title: "Dentists & Dental Clinics",
-        description: "Patient-focused websites that build trust and drive appointments.",
+        icon: Building2,
+        title: "Hotels & Resorts",
+        description: "Direct booking-focused websites that build trust and drive guests.",
         highlight: true,
         link: "/design-catalogue"
     },
     {
-        icon: Building2,
-        title: "Hotels Website",
-        description: "Premium digital experiences for hotels and hospitality businesses.",
+        icon: Activity,
+        title: "Vacation Rentals",
+        description: "Premium digital experiences for luxury villas and apartments.",
         highlight: false,
         link: "#"
     },
     {
-        icon: Activity,
-        title: "Healthcare Clinics",
-        description: "Professional digital presence for medical centers and specialists.",
+        icon: Stethoscope,
+        title: "Spas & Wellness",
+        description: "Professional digital presence for wellness centers and retreats.",
         highlight: false,
         link: "#"
     }
@@ -106,7 +106,7 @@ const Specialization = () => {
                     transition={{ duration: 0.6, delay: 0.4 }}
                     className="text-center text-surface-dark-muted text-sm max-w-2xl mx-auto bg-surface-dark-foreground/5 py-3 px-6 rounded-full inline-block border border-surface-dark-muted/10"
                 >
-                    We’re starting with dental practices and expanding to other service-based businesses.
+                    We focus on the hospitality industry to serve you better.
                 </motion.p>
             </div>
         </section>

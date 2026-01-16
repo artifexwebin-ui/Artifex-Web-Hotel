@@ -1,5 +1,6 @@
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
+import { Link } from "react-router-dom";
 import HeroBackground from "./HeroBackground";
 
 
@@ -43,8 +44,8 @@ const Hero = () => {
         style={{ y: titleY }}
         className="text-4xl md:text-5xl lg:text-7xl font-medium text-white mb-4 leading-tight"
       >
-          Websites That Help Dentists <br className="hidden md:block" />
-          <span className="font-serif italic text-white/90">Get More Appointments</span>
+          Websites That Help Hotels <br className="hidden md:block" />
+          <span className="font-serif italic text-white/90">Get More Direct Bookings</span>
         </motion.h1><motion.p
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -52,7 +53,7 @@ const Hero = () => {
           style={{ y: descY }}
           className="text-white/70 max-w-xl mx-auto mb-10 text-lg"
         >
-          We design modern, conversion-focused websites for dental clinics and growing local practices.
+          We design modern, conversion-focused websites for independent hotels, resorts, and vacation rentals.
         </motion.p><motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -64,12 +65,12 @@ const Hero = () => {
           className="px-8 py-4 bg-surface-dark-foreground text-surface-dark font-medium rounded-full hover:bg-surface-dark-foreground/90 transition-colors shadow-lg hover:shadow-xl hover:-translate-y-0.5"
         >
             Get a Free Website Audit
-          </a><a
-            href="/design-catalogue"
+          </a><Link
+            to="/design-catalogue"
             className="px-8 py-3 border border-surface-dark-muted text-surface-dark-foreground font-medium rounded-full hover:border-surface-dark-foreground transition-colors"
           >
-            View Dental Website Example
-          </a>
+            View Hotel Website Example
+          </Link>
         </motion.div>
       </div>
       </div>

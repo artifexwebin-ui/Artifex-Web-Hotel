@@ -5,8 +5,8 @@ import { X, CheckCircle2, ArrowRight } from "lucide-react";
 const steps = [
   {
     number: "01",
-    title: "Understanding your practice",
-    description: "We dive deep into understanding your goals, audience, and vision to create a strategic foundation.",
+    title: "Understanding your property",
+    description: "We dive deep into understanding your guests, location, and vision to create a strategic foundation.",
     image: "https://images.unsplash.com/photo-1531403009284-440f080d1e12?w=600&auto=format&fit=crop",
     details: [
       "Initial Consultation & Vision Mapping",
@@ -17,8 +17,8 @@ const steps = [
   },
   {
     number: "02",
-    title: "Designing for patient trust",
-    description: "Our designers craft pixel-perfect interfaces using the latest design trends and technologies.",
+    title: "Designing for guest trust",
+    description: "Our designers craft immersive interfaces using the latest design trends to showcase your amenities.",
     image: "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&auto=format&fit=crop",
     details: [
       "Wireframing & UX Layout",
@@ -30,7 +30,7 @@ const steps = [
   {
     number: "03",
     title: "Fast & secure development",
-    description: "Every element is optimized for performance and designed to convert visitors into customers.",
+    description: "Every element is optimized for performance and designed to convert visitors into booked guests.",
     image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&auto=format&fit=crop",
     details: [
       "Clean, Semantic HTML5/CSS3 Coding",

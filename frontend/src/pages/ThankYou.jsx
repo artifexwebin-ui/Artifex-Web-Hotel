@@ -11,7 +11,7 @@ const ThankYou = () => {
     return (
         <div className="min-h-screen bg-black text-white selection:bg-primary/30">
             <Helmet>
-                <title>Thank You | Artifex Web - Dental Website Excellence</title>
+                <title>Thank You | Artifex Web - Hotel Website Excellence</title>
                 <meta name="description" content="Thank you for reaching out to Artifex Web. We have received your inquiry and will get back to you shortly." />
                 <meta name="robots" content="noindex" />
             </Helmet>
@@ -46,7 +46,7 @@ const ThankYou = () => {
                             Thank You for <span className="font-serif italic text-primary">Trusting Us!</span>
                         </h1>
                         <p className="text-lg text-white/60 leading-relaxed">
-                            Your inquiry has been received. Our team of dental design experts will review your request and get back to you within 24 hours to discuss your clinic's digital growth.
+                            Your inquiry has been received. Our team of hospitality design experts will review your request and get back to you within 24 hours to discuss your hotel's digital growth.
                         </p>
 
                         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-8">

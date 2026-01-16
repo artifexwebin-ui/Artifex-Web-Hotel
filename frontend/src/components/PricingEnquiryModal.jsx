@@ -147,7 +147,7 @@ const PricingEnquiryModal = ({ isOpen, onClose, selectedPlan }) => {
                                             <Input
                                                 id="name"
                                                 name="name"
-                                                placeholder="Dr. John Doe"
+                                                placeholder="Hotel Manager Name"
                                                 value={formData.name}
                                                 onChange={handleChange}
                                                 className="h-12 bg-surface-dark-foreground/5 border-surface-dark-foreground/10 focus:border-surface-dark-foreground/30 transition-all font-light"
@@ -161,7 +161,7 @@ const PricingEnquiryModal = ({ isOpen, onClose, selectedPlan }) => {
                                                 id="email"
                                                 name="email"
                                                 type="email"
-                                                placeholder="doctor@example.com"
+                                                placeholder="manager@yourhotel.com"
                                                 value={formData.email}
                                                 onChange={handleChange}
                                                 className="h-12 bg-surface-dark-foreground/5 border-surface-dark-foreground/10 focus:border-surface-dark-foreground/30 transition-all font-light"
@@ -203,7 +203,7 @@ const PricingEnquiryModal = ({ isOpen, onClose, selectedPlan }) => {
                                         <Textarea
                                             id="message"
                                             name="message"
-                                            placeholder="Tell us about your clinic..."
+                                            placeholder="Tell us about your property..."
                                             value={formData.message}
                                             onChange={handleChange}
                                             rows={4}

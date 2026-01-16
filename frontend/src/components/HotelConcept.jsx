@@ -1,22 +1,23 @@
 import { motion } from "framer-motion";
-import { Calendar, Smartphone, Shield, Search, ArrowRight } from "lucide-react";
-import dentalConceptImage from "../assets/dental_concept_artifex.png";
+import { Calendar, Smartphone, Star, Search, ArrowRight } from "lucide-react";
+import { Link } from "react-router-dom";
+import hotelConceptImage from "../assets/dental_concept_artifex.png"; // Keeping same image for now as requested ("keep layout and everything same")
 
 const features = [
     {
         icon: Calendar,
-        title: "Appointment-focused",
-        description: "Streamlined booking flow to convert visitors into patients."
+        title: "Direct Booking Focused",
+        description: "Streamlined booking flow to convert visitors into guests."
     },
     {
         icon: Smartphone,
         title: "Mobile-first experience",
-        description: "Flawless navigation on all devices for on-the-go patients."
+        description: "Flawless navigation for guests booking on the go."
     },
     {
-        icon: Shield,
-        title: "Trust-building sections",
-        description: " prominently displayed reviews, credentials, and testimonials."
+        icon: Star,
+        title: "Trust & Amenities",
+        description: "Prominently displayed reviews, room details, and amenities."
     },
     {
         icon: Search,
@@ -25,7 +26,7 @@ const features = [
     }
 ];
 
-const DentistConcept = () => {
+const HotelConcept = () => {
     return (
         <section className="py-24 bg-surface-dark relative overflow-hidden">
             <div className="container mx-auto px-6">
@@ -47,11 +48,11 @@ const DentistConcept = () => {
 
                             <h2 className="text-3xl md:text-5xl font-medium text-surface-dark-foreground mb-6 leading-tight">
                                 Built Specifically for <br />
-                                <span className="font-serif italic text-primary">Dental Clinics</span>
+                                <span className="font-serif italic text-primary">Hotels & Resorts</span>
                             </h2>
 
                             <p className="text-surface-dark-muted text-lg mb-10 leading-relaxed max-w-xl">
-                                We understand the unique needs of dental practices. Our websites are designed to establish trust and make appointment scheduling effortless.
+                                We understand the unique needs of the hospitality industry. Our websites are designed to establish trust and make direct booking effortless.
                             </p>
 
                             <div className="grid sm:grid-cols-2 gap-x-8 gap-y-10 mb-10">
@@ -77,13 +78,13 @@ const DentistConcept = () => {
                                 ))}
                             </div>
 
-                            <a
-                                href="/design-catalogue"
+                            <Link
+                                to="/design-catalogue"
                                 className="inline-flex items-center gap-2 px-8 py-4 bg-surface-dark-foreground text-surface-dark font-medium rounded-full hover:bg-surface-dark-foreground/90 transition-colors shadow-lg hover:shadow-xl hover:-translate-y-0.5"
                             >
-                                View Dental Website Example
+                                View Hotel Website Example
                                 <ArrowRight size={18} />
-                            </a>
+                            </Link>
                         </motion.div>
                     </div>
 
@@ -98,13 +99,13 @@ const DentistConcept = () => {
                         >
                             <div className="absolute inset-0 bg-gradient-to-t from-surface-dark/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10" />
                             <img
-                                src={dentalConceptImage}
-                                alt="Dental Clinic Website Concept"
+                                src={hotelConceptImage}
+                                alt="Hotel Website Concept"
                                 className="w-full h-auto object-cover"
                             />
 
                             <div className="absolute bottom-6 left-6 right-6 z-20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 translate-y-4 group-hover:translate-y-0 text-white">
-                                <p className="font-medium text-sm">Example Layout: Modern & Conversational</p>
+                                <p className="font-medium text-sm">Example Layout: Modern & Inviting</p>
                             </div>
                         </motion.div>
 
@@ -117,4 +118,4 @@ const DentistConcept = () => {
     );
 };
 
-export default DentistConcept;
+export default HotelConcept;

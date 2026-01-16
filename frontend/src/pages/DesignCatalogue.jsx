@@ -7,59 +7,51 @@ import { ArrowRight, ExternalLink, BookOpen, Star } from "lucide-react";
 const designs = [
     {
         id: 1,
-        title: "Smile Bright",
-        category: "Cosmetic Dentistry",
-        image: "/dental-clinic-specialty.jpg",
-        description: "Vibrant and welcoming interface for cosmetic specialists.",
-        link: "https://luxury-cosmetic-dentist-website.vercel.app/"
+        title: "The Royal Orchard",
+        category: "Luxury Resort",
+        image: "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=2070&auto=format&fit=crop",
+        description: "Elegant and immersive experience for premium resorts with booking integration.",
+        link: "#"
     },
     {
         id: 2,
-        title: "Minimal Dental",
-        category: "Dental Clinic",
-        image: "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=2070&auto=format&fit=crop",
-        description: "Clean, modern design focused on trust and patient care. Ideal for practices that value simplicity and clarity.",
-        link: "https://minimal-dental-website.vercel.app/"
+        title: "Urban Stay",
+        category: "City Hotel",
+        image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=2070&auto=format&fit=crop",
+        description: "Clean, modern design focused on business travelers and city explorers.",
+        link: "#"
     },
     {
         id: 3,
-        title: "Care Plus",
-        category: "General Practice (SEO Friendly)",
-        image: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=2053&auto=format&fit=crop",
-        description: "Professional layout suitable for multi-specialty clinics.",
-        link: "https://local-seo-l4ki.vercel.app/"
+        title: "Seaside Haven",
+        category: "Beachfront Villa",
+        image: "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?q=80&w=2070&auto=format&fit=crop",
+        description: "Relaxing visual aesthetic for vacation rentals and beach houses.",
+        link: "#"
     },
     {
         id: 4,
-        title: "Pearly Multi-Location",
-        category: "Multi-Clinic Group",
-        image: "/multi-location-real.jpg",
-        description: "Sophisticated design for dental groups with multiple locations and complex SEO needs.",
-        link: "https://multi-locationn.vercel.app/"
+        title: "Mountain Retreat",
+        category: "Boutique Hotel",
+        image: "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=2070&auto=format&fit=crop",
+        description: "Cozy and atmospheric design for mountain lodges and boutique stays.",
+        link: "#"
     },
     {
         id: 5,
-        title: "Personal Dentist",
-        category: "Personal Branding",
-        image: "/personal-dentist-v2.jpg",
-        description: "Elegant personal website design for individual dental practitioners.",
-        link: "https://personal-d-entist-website.vercel.app/"
+        title: "Wellness Sanctuary",
+        category: "Spa Resort",
+        image: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?q=80&w=2070&auto=format&fit=crop",
+        description: "Serene layout focused on wellness packages and spa amenities.",
+        link: "#"
     },
     {
         id: 6,
-        title: "Elite Smiles",
-        category: "Luxury Dental Spa",
-        image: "https://images.unsplash.com/photo-1609840114035-3c981b782dfe?q=80&w=2070&auto=format&fit=crop",
-        description: "High-end aesthetic for premium dental services.",
-        link: "https://behance-unique.vercel.app/"
-    },
-    {
-        id: 7,
-        title: "Dental Education Hub",
-        category: "Content & Resources",
-        image: "/education-hub.jpg",
-        description: "Educational focused layout tailored for content marketing and building authority.",
-        link: "https://content-rich.vercel.app/"
+        title: "Grand Palace",
+        category: "Heritage Hotel",
+        image: "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?q=80&w=2070&auto=format&fit=crop",
+        description: "Classic and majestic design for heritage properties.",
+        link: "#"
     }
 ];
 
@@ -70,8 +62,8 @@ const DesignCatalogue = () => {
     return (
         <div className="min-h-screen bg-background">
             <Helmet>
-                <title>Design Catalogue | Dental Website Examples - Artifex Web</title>
-                <meta name="description" content="Explore our library of premium dental website templates and case studies. Modern, mobile-first designs crafted for Indian dental practices." />
+                <title>Design Catalogue | Hotel Website Examples - Artifex Web</title>
+                <meta name="description" content="Explore our library of premium hotel website templates and case studies. Modern, mobile-first designs crafted for hospitality businesses." />
                 <link rel="canonical" href="https://artifexweb.in/design-catalogue" />
             </Helmet>
             <Navbar />
@@ -88,7 +80,7 @@ const DesignCatalogue = () => {
                             Design Catalogue
                         </h1>
                         <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-                            Explore our collection of premium, professionally crafted designs tailored for dental and healthcare practices.
+                            Explore our collection of premium, professionally crafted designs tailored for hotels, resorts, and vacation rentals.
                         </p>
                     </motion.div>
 

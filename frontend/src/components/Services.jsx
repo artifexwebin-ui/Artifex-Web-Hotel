@@ -5,44 +5,44 @@ import { Globe, Palette, ShoppingCart, Code, Layers, Zap, ArrowRight, X, Check }
 const services = [
   {
     icon: Globe,
-    title: "Patient-First Websites",
-    description: "Trustworthy designs that convert visitors into booked appointments.",
+    title: "Guest-First Websites",
+    description: "Trustworthy designs that convert visitors into booked guests.",
     details: [
-      "Custom UI/UX design tailored for dental patients",
+      "Custom UI/UX design tailored for hotel guests",
       "Accessibility compliance (WCAG) for all users",
       "Clear calls-to-action for higher conversion rates",
-      "Integration with patient forms and portals"
+      "Integration with booking engines"
     ]
   },
   {
     icon: Palette,
-    title: "Medical Branding",
+    title: "Hospitality Branding",
     description: "Professional identity that builds confidence and authority in your local area.",
     details: [
       "Logo design and visual identity systems",
       "Consistent color palettes and typography",
       "Brand guidelines for social media and print",
-      "Clinic stationery and brochure design"
+      "Hotel stationery and brochure design"
     ]
   },
   {
     icon: ShoppingCart,
-    title: "Online Booking & Payments",
-    description: "Seamless integration for patient appointments and secure bill payments.",
+    title: "Direct Booking Engine",
+    description: "Seamless integration for room reservations and secure payments.",
     details: [
-      "Integration with major practice management software",
-      "24/7 online appointment scheduling",
-      "Secure payment gateways for treatments",
-      "Automated appointment reminders"
+      "Integration with major PMS (Property Management Systems)",
+      "24/7 online room availability checks",
+      "Secure payment gateways for bookings",
+      "Automated booking confirmations"
     ]
   },
   {
     icon: Code,
     title: "Local SEO Dominance",
-    description: "Optimized structure to ensure your clinic appears first in local searches.",
+    description: "Optimized structure to ensure your hotel appears first in local searches.",
     details: [
       "Google Business Profile optimization",
-      "Local keyword targeting (e.g., 'dentist near me')",
+      "Local keyword targeting (e.g., 'hotels near me')",
       "Review management strategies",
       "Location-specific landing pages"
     ]
@@ -50,7 +50,7 @@ const services = [
   {
     icon: Layers,
     title: "Mobile Optimization",
-    description: "Flawless experience for patients browsing on smartphones and tablets.",
+    description: "Flawless experience for guests browsing on smartphones and tablets.",
     details: [
       "Responsive design for all screen sizes",
       "Touch-friendly navigation menus",
@@ -61,7 +61,7 @@ const services = [
   {
     icon: Zap,
     title: "Fast Page Speed",
-    description: "Instant loading times to reduce bounce rates and keep patients engaged.",
+    description: "Instant loading times to reduce bounce rates and keep guests engaged.",
     details: [
       "Image optimization and lazy loading",
       "Code minification and caching strategies",
@@ -113,10 +113,10 @@ const Services = () => {
         >
           <span className="text-sm uppercase tracking-widest text-muted-foreground mb-4 block">Our Expertise</span>
           <h2 className="text-4xl md:text-5xl font-medium mb-4">
-            How We Help Your <span className="font-serif italic">Practice Grow Online.</span>
+            How We Help Your <span className="font-serif italic">Property Grow Online.</span>
           </h2>
           <p className="text-muted-foreground max-w-xl mx-auto">
-            We provide the essential tools to attract new patients and build a thriving practice.
+            We provide the essential tools to attract new guests and build a thriving brand.
           </p>
         </motion.div>
 

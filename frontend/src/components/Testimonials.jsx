@@ -10,12 +10,12 @@ const reasons = [
   {
     icon: Target,
     title: "Conversion-first mindset",
-    description: "Strategies designed to turn website visitors into loyal patients."
+    description: "Strategies designed to turn website visitors into booked guests."
   },
   {
     icon: Layout,
     title: "Clean, modern design",
-    description: "Aesthetics that reflect the professionalism and care of your practice."
+    description: "Aesthetics that reflect the professionalism and luxury of your property."
   },
   {
     icon: HeartHandshake,
@@ -31,7 +31,7 @@ const Testimonials = () => {
         <div className="mb-16">
           <span className="text-surface-dark-muted text-sm uppercase tracking-widest mb-4 block">Our Values</span>
           <h2 className="text-4xl md:text-5xl font-medium text-surface-dark-foreground max-w-3xl">
-            Why Practices <span className="font-serif italic text-surface-dark-muted">Choose Artifex</span>
+            Why Hoteliers <span className="font-serif italic text-surface-dark-muted">Choose Artifex</span>
           </h2>
         </div>
 

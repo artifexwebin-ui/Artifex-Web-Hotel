@@ -9,8 +9,8 @@ const CustomWebsites = () => {
     return (
         <div className="min-h-screen bg-background">
             <Helmet>
-                <title>Custom Dental Website Design | Artifex Web India</title>
-                <meta name="description" content="Get a tailor-made, high-performance website for your dental clinic in India. Mobile-optimized, fast, and designed to convert patients." />
+                <title>Custom Hotel Website Design | Artifex Web India</title>
+                <meta name="description" content="Get a tailor-made, high-performance website for your hotel or resort. Mobile-optimized, fast, and designed to convert visitors into direct bookings." />
                 <link rel="canonical" href="https://artifexweb.in/services/custom-websites" />
             </Helmet>
             <Navbar />
